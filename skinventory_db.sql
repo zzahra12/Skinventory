@@ -1,0 +1,1 @@
+ALTER TABLE barang_masuk ADD merek VARCHAR(100) AFTER jenis_barang;
